@@ -1,0 +1,11 @@
+{
+  "name": "mike-fitness-pal",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Static site deployed to Cloudflare Pages via Wrangler",
+  "scripts": {
+    "start": "wrangler pages dev public",
+    "preview": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public"
+  }
+}
